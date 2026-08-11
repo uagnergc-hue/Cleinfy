@@ -1,0 +1,7 @@
+CLEINFY V14.8 — DEPLOY DO RADAR REAL
+
+1. Envie TODOS os arquivos desta pasta para o repositório da Cleinfy.
+2. No Render, faça Deploy latest commit.
+3. Abra /health e confirme: "build":"14.8", "searchFallback":true e o provedor "bingrss".
+4. Teste Radar: Facebook, WhatsApp e Telegram.
+5. Faça a primeira busca e depois “Procurar outros 10”; o segundo lote não deve repetir URLs já vistas.

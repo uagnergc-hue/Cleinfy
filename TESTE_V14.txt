@@ -1,0 +1,15 @@
+CLEINFY V14.2 — RESULTADO DE TESTES
+
+Comando:
+python -m unittest discover -s tests -v
+
+Resultado final:
+27 testes executados
+27 aprovados
+0 falhas
+0 erros
+
+Checagens adicionais:
+node --check app.js -> OK
+python -m py_compile server.py -> OK
+/health local -> build 14.2, ownerReady=true, redes Facebook/WhatsApp/Telegram, strictGroupLinks=true

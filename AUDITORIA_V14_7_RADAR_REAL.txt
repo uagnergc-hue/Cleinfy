@@ -1,0 +1,15 @@
+CLEINFY V14.8 — AUDITORIA DO RADAR REAL
+
+CORREÇÃO PRINCIPAL
+- O Radar agora extrai URLs de grupo também do TEXTO/SNIPPET dos resultados de busca.
+- Antes, ele só aceitava o href principal do buscador. Isso fazia convites de WhatsApp presentes dentro de fóruns/diretórios serem ignorados.
+- Adicionado Bing RSS como quarta rota de busca, além de DuckDuckGo, Bing HTML e Google.
+- Telegram ganhou filtro semântico para reduzir canais/posts quando o snippet identifica subscribers/canal/channel.
+
+REGRESSÕES REAIS INCLUÍDAS NOS TESTES
+- Facebook: https://www.facebook.com/groups/1448336462046730/
+- WhatsApp: https://chat.whatsapp.com/7hjvr2JQGQ5InJNzVWFpbw
+- Telegram: https://t.me/RioDeJaneiro_RJ
+
+IMPORTANTE
+Os testes locais garantem o parser, filtros, API e UI. A disponibilidade dos buscadores externos pode mudar e só pode ser confirmada no ambiente online no momento da consulta.

@@ -1,0 +1,20 @@
+CLEINFY V14.2 — AUDITORIA DO LAYOUT PRETO + VERMELHO
+
+Escopo:
+- Website institucional redesenhado
+- Painel inteiro rethemed em preto + vermelho
+- Sem mascote/leão
+- Sem depoimentos, vendas, urgência ou contadores promocionais falsos
+- Funcionalidades da V14 preservadas
+
+Validações executadas:
+- Python server.py: compilação OK
+- JavaScript app.js: node --check OK
+- HTML: estrutura e IDs validados
+- CSS: parse sintático validado
+- Testes automatizados: 27/27 OK
+- Layout desktop: sem overflow horizontal
+- Layout mobile 390px: sem overflow horizontal
+- /health local: build 14.2
+
+Observação: nenhum software sério pode prometer ausência absoluta de bugs em todos os ambientes, mas esta versão passou a suíte e as validações disponíveis antes da entrega.
